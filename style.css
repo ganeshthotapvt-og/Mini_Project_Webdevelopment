@@ -1,0 +1,179 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: #222222;
+  background-color: #f7f5f0;
+}
+
+.container {
+  width: 90%;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+header {
+  background-color: #7a281d;
+  color: #ffffff;
+  padding: 16px 0;
+}
+
+.nav-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.logo {
+  font-size: 22px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.hero {
+  background-color: #3d2c24;
+  color: #ffffff;
+  text-align: center;
+  padding: 50px 16px;
+}
+
+.hero h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  margin-bottom: 20px;
+  color: #f0e6dc;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #d97724;
+  color: #ffffff;
+  padding: 10px 18px;
+  text-decoration: none;
+  border: none;
+  border-radius: 4px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #b85e14;
+}
+
+main {
+  padding: 30px 0;
+}
+
+.box {
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 6px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.box h2 {
+  color: #7a281d;
+  margin-bottom: 14px;
+  border-bottom: 2px solid #f0e6dc;
+  padding-bottom: 6px;
+}
+
+.box h3 {
+  margin-top: 18px;
+  margin-bottom: 10px;
+  color: #333333;
+}
+
+.menu-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.menu-item {
+  flex: 1 1 250px;
+  background-color: #fdfbf7;
+  border: 1px solid #e6dfd3;
+  border-radius: 4px;
+  padding: 14px;
+}
+
+.menu-item h4 {
+  margin-bottom: 6px;
+  color: #222222;
+}
+
+.menu-item p {
+  font-size: 14px;
+  color: #555555;
+  margin-bottom: 8px;
+}
+
+.price {
+  font-weight: bold;
+  color: #7a281d;
+}
+
+.hours-list {
+  list-style: disc;
+  margin-left: 20px;
+  margin-top: 8px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.contact-form label {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 9px;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+}
+
+.contact-form button {
+  align-self: flex-start;
+  margin-top: 6px;
+}
+
+footer {
+  background-color: #2b211c;
+  color: #dddddd;
+  text-align: center;
+  padding: 16px 0;
+  font-size: 14px;
+}
